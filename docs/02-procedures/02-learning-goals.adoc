@@ -28,37 +28,51 @@
 * Agile EAM-Prinzipien kennen, wie z.B. Architektur auf Abruf, Feedbackschleifen, kurze Releasezyklen, kontinuierliche Architekturentwicklung und -Refactoring, Einbeziehung von Stakeholdern
 
 [[LZ-2-3]]
-==== LZ 2-3: Business-Capabilities als Brücke zwischen Geschäfts- und Softwarearchitektur
+==== LZ 2-3: KI-Use-Cases aus Business-Capabilities ableiten und nach Nutzen, Machbarkeit und Risiko priorisieren.
 * Definition, Nutzen und Anwendungsbereiche von Business-Capabilities erklären.
 * Zusammenhang zwischen Business-Capabilities und Architekturdomänen kennen.
 * Bezug von Business-Capabilities zu Softwarearchitekturmethoden, z.B. Domain-Driven-Design kennen.
+* Potenzielle KI-Anwendungsfälle aus einer Geschäftsfähigkeit ableiten und nach erwartetem Nutzen, Machbarkeit und Risiko priorisieren. 
+* Für den bestplatzierten Anwendungsfall eine KI-Lösung mit der besten Alternative ohne KI anhand derselben Ausgangsbasis vergleichen und anschließend begründen, ob der Einsatz von KI weiterverfolgt, zurückgestellt oder verworfen werden soll.
 
 [[LZ-2-4]]
-==== LZ-2-4: Methoden zur Aufnahme und Analyse der Ist-Architektur
+==== LZ-2-4: KI-gestützte Analyse der Ist-Architektur und des Portfolios sowie Validierung der Ergebnisse
 * Herausforderungen bei der Beschreibung und Modellierung der Ist-Architektur kennen.
 * Verschiedene Instrumente und Verfahren zur Analyse und Bewertung von vorhandenen Architekturen kennen, z. B. Reifegradanalyse, Gap-Analyse, Impact-Analyse, Risiko-Analyse, Szenario-basierte Bewertung, Kosten-Nutzen-Analyse usw.
+* Eine KI-generierte Erkenntnis über die Applikationslandschaft validieren, bevor sie als Grundlage für eine Portfolioentscheidung verwendet wird. 
+* Festgestellte Abhängigkeiten, Redundanzen oder Lücken anhand maßgeblicher Informationsquellen überprüfen, verifizierte Tatsachen von unbelegten Schlussfolgerungen unterscheiden und erläutern, ob die korrigierte Erkenntnis die ursprüngliche Empfehlung verändert.
+
 
 [[LZ-2-5]]
-==== LZ 2-5: Methoden zur (Weiter-)Entwicklung der Ziel-Architektur
+==== LZ 2-5: Methoden zur (Weiter-)Entwicklung der Ziel-Architektur unter Berücksichtigung von KI-Readiness und Datenstrategie
 * Analyse der Geschäftstreiber, -strategie und -anforderungen als Basis für die Ziel-Architektur verstehen.
 * Entwicklung der applikationsübergreifende Zielarchitektur darstellen und erklären.
 * Notwendigkeit zur kontinuierlichen Fortschreibung der Ziel-Architektur verstehen.
+* Eine Zielarchitektur entwerfen, für deren Betrieb die Organisation ausreichend vorbereitet ist. 
+* Für eine ausgewählte Geschäftsfähigkeit aufzeigen, an welchen Stellen KI die Arbeitsabläufe verändert, welche Daten verwendet werden dürfen, wer die Kontrolle über diese Daten hat und wo menschliches Urteilsvermögen weiterhin erforderlich ist. 
+* Ein organisatorisches oder technisches Defizit identifizieren, das eine Anpassung oder Zurückstellung des Architekturentwurfs erforderlich macht.
 
 [[LZ-2-6]]
-==== LZ 2-6: Methoden zur (Weiter-)Entwicklung der Architektur-Roadmap
+==== LZ 2-6: Methoden zur (Weiter-)Entwicklung der KI-Architektur-Roadmap
 * Ableitung der Soll-Architektur aus Ist- und Zielarchitektur verstehen.
 * Impact- und Gap-Analyse kennen.
 * Vorgehensweise zur Architekturplanung (Roadmap) erklären können.
 * Notwendigkeit zur kontinuierlichen Fortschreibung der Roadmap verstehen.
+* Die Lücke zwischen Ist- und Zielarchitektur in eine schrittweise Roadmap überführen.
+* Für jeden Übergang die Voraussetzungen, die verantwortliche Person und die erforderlichen Nachweise für den nächsten Schritt benennen. 
+* Zwischen der Freigabe eines begrenzten Pilotprojekts und der Freigabe seiner Ausweitung unterscheiden sowie ein Ergebnis definieren, das eine Unterbrechung oder die Rückkehr zum bisherigen Arbeitsablauf erforderlich macht.
 
 [[LZ-2-7]]
-==== LZ 2-7: Architekturprinzipien
+==== LZ 2-7: KI-Architekturprinzipien
 * Architekturprinzipien als Bestandteil der Unternehmensarchitektur verstehen.
 * Kategorisierung von Architekturprinzipien kennen.
 * TOGAF-Architekturprinzipienkatalog kennen.
+* Ein Architekturprinzip für den unternehmensweiten Einsatz von KI formulieren, das als Grundlage für die Auswahl zwischen Architekturentwürfen dient. 
+* Die Begründung und den Geltungsbereich des Prinzips darlegen, es auf zwei konkurrierende Architekturentwürfe anwenden und die erforderlichen Nachweise zur Einhaltung des Prinzips oder zur Begründung einer Ausnahme benennen. 
+* Beispielsweise die Vorgabe „Menschliche Aufsicht sicherstellen“ in eine konkrete Regel überführen, die festlegt, welche Aktionen vor ihrer Ausführung einer menschlichen Freigabe bedürfen.
 
 [[LZ-2-8]]
-==== LZ 2-8: Referenzmodelle bzw. -architekturen
+==== LZ 2-8: Gemeinsam genutzte KI-Plattformen und Make-or-Buy-Entscheidungen
 * Standards, Referenzmodelle, Best Practices, Architekturrichtlinien und -Prinzipien als Treiber für Qualität verstehen.
 * Definition und Einsatz von Referenzarchitekturen kennen.
 * Beispiele für Referenzarchitekturmodelle kennen, z.B.:
@@ -69,9 +83,12 @@
 * Referenzmodelle als Mittel zum Wissensmanagement / -transfer kennen.
 * Die Herausforderungen (z.B. Abstraktionsgrad, Rahmenbedingungen) bei der Weiterentwicklung der Referenzmodelle kennen.
 * Abgrenzung und Zusammenhänge zwischen Referenzmodellen auf der Unternehmens- und der Softwarearchitektur-Ebene kennen.
+* Empfehlen, welche KI-Fähigkeiten anwendungsübergreifend bereitgestellt und ob diese selbst entwickelt oder extern bezogen werden sollten. 
+* Die Alternativen anhand der Kosten pro erfolgreich erzieltem Geschäftsergebnis über denselben Betrachtungszeitraum, der Kontrolle über Daten und Modelle, des Integrationsaufwands sowie der Ausstiegsmöglichkeiten vergleichen. 
+* Das wiederverwendbare Architekturmuster und die Bedingungen dokumentieren, unter denen eine Anwendung davon abweichen sollte.
 
 [[LZ-2-9]]
-==== LZ 2-9: EAM-Repository
+==== LZ 2-9: EAM-Repository, KI-gestützte Pflege und Validierung
 * Funktion und Nutzen von EAM-Repositories verstehen, z.B. Historisierung, Deltaermittlung und Versionierung.
 * Herausforderungen bei der Pflege und Aktualisierung der Daten in das Repository kennen.
 * Herausforderungen bei der Beschreibung der unterschiedlichen Architekturdomänen (z.B. Geschäfts-, Informations-, Applikations- und Technologe-Domäne) sowie Architekturebenen (z. B. Übergänge zwischen Unternehmensarchitektur, Solution-Architektur und Softwarearchitektur) verstehen.
@@ -80,6 +97,10 @@
 ** Dokumentation von Ist-, Soll- und Zielarchitekturen
 ** Standards (Industriestandards, etc.)
 ** Referenzbibliothek (Referenzarchitekturen, Vorlagen, Muster, etc.), z.B. TOGAF-Referenzmodelle
+* Entscheiden, welche von der KI vorgeschlagenen Repository-Änderungen übernommen, korrigiert oder abgelehnt werden. 
+* Bei einer übernommenen Änderung die Quelle, den Prüfer und die Version dokumentieren, damit ein anderer Architekt die Entscheidung nachvollziehen kann. 
+* Bei einem ungelösten Widerspruch festlegen, wer für dessen Klärung verantwortlich ist, anstatt eine Schlussfolgerung als Tatsache zu dokumentieren.
+
 
 // end::DE[]
 
@@ -110,37 +131,55 @@
 * Agile EAM principles, such as architecture on demand, feedback loops, short release cycles, continuous architecture development and refactoring, stakeholder involvement
 
 [[LG-2-3]]
-==== LG 2-3: Business capabilities as a link between business and software architecture.
+==== LG 2-3: Derive AI use cases from business capabilities and prioritise them according to benefit, feasibility and risk.
 * Explain the definition, benefits, and uses of business capabilities.
 * Know the relationship between business capabilities and architecture domains.
 * Know the relation of business capabilities to software architecture methodologies, e.g., domain-driven design.
+* Derive and rank candidate AI use cases from a business capability by expected outcome, feasibility and risk. 
+* For the leading candidate, compare AI with the strongest non-AI alternative against the same baseline, then justify a decision to pursue, defer or reject AI.
+
 
 [[LG-2-4]]
-==== LG-2-4: Methods for specifying and analyzing the baseline architecture.
+==== LG-2-4: AI-supported analysis of the current architecture and portfolio, and validation of the results
 * Know the challenges in describing and modeling the baseline architecture.
 * Know the various tools and techniques for analyzing and evaluating the baseline architectures, e.g., maturity analysis, gap analysis, impact analysis, risk analysis, scenario-based assessment, cost-benefit analysis, etc.
+* Validate an AI-generated finding about the application landscape before using it in a portfolio decision. 
+* Trace a claimed dependency, duplication or gap to authoritative records; distinguish verified facts from unsupported inferences; and explain whether the corrected finding changes the recommendation.
+
 
 [[LG-2-5]]
-==== LG 2-5: Methods for developing and changing the target architecture.
+==== LG 2-5: Methods for developing and evolving the target architecture, considering AI readiness and data strategy
 * Understand that the analysis of the business drivers, strategy, and requirements are a basis for the target architecture.
 * Present and explain the evolution of a target architecture that impacts multiple applications.
 * Understand the need to continuously update the target architecture.
+* Design a target architecture that the organization is ready to operate. 
+* For a selected capability, show where AI changes the workflow, which data may be used and who controls it, and where human judgment remains necessary. 
+* Identify a readiness gap that would require changing or deferring the design.
+
 
 [[LG-2-6]]
-==== LG 2-6: Methods for developing and changing the architecture roadmap.
+==== LG 2-6: Methods for developing and changing the AI architecture roadmap
 * Understand how to derive transition architectures from the baseline and target architectures.
 * Know impact and gap analysis.
 * Be able to explain the approach for architecture planning (roadmap).
 * Understand the need to continuously update roadmap.
+* Turn the gap between the baseline and target architectures into a staged roadmap. 
+* For each transition, name the prerequisite, accountable owner and evidence required to advance. 
+* Distinguish permission to run a bounded pilot from permission to expand it, and specify a result that would trigger a pause or return to the previous workflow.
+
 
 [[LG-2-7]]
-==== LG 2-7: Architecture Principles
+==== LG 2-7: AI Architecture Principles
 * Understand architecture principles as a part of enterprise architecture.
 * Know how to categorize architecture principles.
-* Know the TOGAF architecture principles catalog.
+* Know the TOGAF architecture principles catalog.#
+* Formulate an enterprise AI architecture principle that can decide between designs. 
+* State its rationale and scope, apply it to two competing designs, and identify the evidence needed to demonstrate conformance or justify an exception. 
+* For example, turn “retain human oversight” into a rule specifying which actions require approval before execution.
+
 
 [[LG-2-8]]
-==== LG 2-8: Reference models or architectures.
+==== LG 2-8: Shared AI platforms and make-or-buy decisions
 * Understand standards, reference models, best practices, architecture guidelines, and principles as drivers of quality.
 * Know the definition and use of reference architectures.
 * Know examples of reference architecture models, e.g.:
@@ -151,9 +190,13 @@
 * Know reference models as a means of knowledge management / transfer.
 * Know the challenges (e.g., level of abstraction, constraints) in evolving reference models.
 * Know the differences and relationships between reference models at the enterprise and software architecture levels.
+* Recommend what AI capabilities to share across applications and whether to build or buy them. 
+* Compare alternatives using cost per successful business outcome over the same time horizon, data and model control, integration effort and ability to exit. 
+* Capture the reusable pattern and the conditions under which an application should depart from it.
+
 
 [[LG-2-9]]
-==== LG 2-9: EAM Repository
+==== LG 2-9: EAM Repository; AI-assisted repository upkeep and validation
 * Understand the function and benefits of EAM repositories, e.g., maintaining a history of changes, determining the delta, and versioning.
 * Know the challenges in maintaining and updating data in the repository.
 * Understand the challenges in describing different architectural domains (e.g., business, information, application, and technology domains) and architectural layers (e.g., transitions between enterprise architecture, solution architecture, and software architecture).
@@ -162,6 +205,10 @@
 ** Documentation of baseline, transition, and target architectures
 ** Standards (industry standards, etc.)
 ** Reference library (reference architectures, templates, patterns, etc.), e.g., TOGAF reference models
+* Decide which AI-suggested repository changes to accept, correct or reject. 
+* For an accepted change, record its source, reviewer and version so another architect can reconstruct the decision. 
+* For an unresolved conflict, identify who must resolve it rather than recording an inference as fact.
+
 
 // end::EN[]
 
