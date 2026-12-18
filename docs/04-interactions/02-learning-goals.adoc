@@ -30,10 +30,13 @@
 * Einflüsse von Applikationsänderungen (in Abgrenzung zur Neuentwicklung) an die Unternehmensarchitektur kennen
 
 [[LZ-4-3]]
-==== LZ 4-3: Applikationsübergreifende Architekturthemen (Querschnittskonzepte)
+==== LZ 4-3: Unternehmensweite Integration von KI-Systemen und Agenten, Daten- und Modell-Lifecycle.
 * Unternehmensarchitektur-Themen kennen, die mehrere Applikationen betreffen, z.B. Schnittstellen, Integration, Internationalisierung, Sicherheit, Administration, Monitoring, Transaktionsmanagement, Benutzerinteraktion, Ablaufsteuerung, Zuverlässigkeit usw.
 * Aufteilung der Verantwortungen für die applicationsübergreifende Themen entscheiden können
 * Wechselwirkung der applikationsübergreifenden Themen zwischen der Unternehmensarchitektur und der Softwarearchitektur verstehen
+* Die Auswirkungen einer Änderung an gemeinsam genutzten Daten oder Modellen auf Anwendungen nachvollziehen, die ein KI-System oder einen KI-Agenten nutzen. 
+* Die betroffenen Anwendungen, die Handlungsbefugnisse des Agenten und die Zuordnung der Schutzmaßnahmen zur Plattform beziehungsweise zur jeweiligen Anwendung aufzeigen. 
+* Festlegen, welche Aspekte erneut bewertet werden müssen, welches Ergebnis ein Eingreifen erforderlich macht und wie die betroffenen Arbeitsabläufe sicher auf alternative Verfahren zurückgreifen können.
 
 // end::DE[]
 
@@ -65,10 +68,14 @@
 * Know that application changes (not just new development) influence enterprise architecture.
 
 [[LG-4-3]]
-==== LG 4-3: Architectural aspects that impact multiple applications (crosscutting concerns or concepts).
+==== LG 4-3: Enterprise-wide integration of AI systems and agents, data and model lifecycle
 * Know architectural aspects that affect multiple applications, e.g., interfaces, integration, internationalization, security, administration, monitoring, transaction management, user interaction, flow control, reliability, etc.
 * Be able to decide on the division of responsibilities for aspects that impact multiple applications.
 * Understand the interrelationship between enterprise architecture and software architecture regarding these aspects.
+* Trace the impact of a shared data or model change across applications that use an AI system or agent. 
+* Show the affected consumers, what the agent is permitted to do, and which safeguards belong to the platform versus each application. 
+* Define what must be re-evaluated, what result triggers intervention, and how affected workflows fall back safely.
+
 
 // end::EN[]
 
