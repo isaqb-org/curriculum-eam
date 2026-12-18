@@ -2,43 +2,55 @@
 
 // tag::DE[]
 [[LZ-3-1]]
-==== LZ 3-1: Governance Begriffe und Konzepte
+==== LZ 3-1: Governance-Begriffe und -Konzepte sowie KI-Risikoklassifizierung und Compliance
 * Definition, Ziele und Nutzen der Architektur-Governance kennen
 * Aufgaben von Architektur-Governance verstehen, z.B. Risikomanagement, Compliance.
 * Schnittmengen zwischen Unternehmensarchitektur und Softwarearchitektur bzgl. Governance verstehen.
 * Funktion, Aufgabe und Zusammensetzung von Architekturgremien erklären.
 * Anforderungen und Akzeptanzkriterien als Basis für die Compliance verstehen.
 * Methoden zur Überwachung und Beurteilung der Architektur-Compliance verstehen, z. B. nach TOGAF.
+* Einen KI-Anwendungsfall anhand einer vorgegebenen Risikorichtlinie klassifizieren und die Klassifizierung in überprüfbare Kontrollmaßnahmen überführen. 
+* Für jedes wesentliche Risiko die Kontrollmaßnahme, die erforderlichen Nachweise ihrer Wirksamkeit sowie etwaige Restrisiken benennen, die eine Eskalation erfordern. 
+* Zwischen der Feststellung der Architekturkonformität und der Beurteilung der Rechtskonformität unterscheiden.
 
 [[LZ-3-2]]
-==== LZ 3-2: Governance-Rollen und -Verantwortungen
+==== LZ 3-2: Verantwortlichkeiten und Aufsicht in der KI-Governance
 * Definition von unterschiedlichen Architektenrollen (z. B. Unternehmensarchitekt, Solution-Architekt und Softwarearchitekt) und -verantwortungen sowie deren Abgrenzungen und Zusammenhänge verstehen.
 * Die architektur- und geschäftsdomänenübergreifende Zusammenarbeit als Erfolgsfaktor verstehen, z.B. durch Architektur-Communities.
 * Die Wechselwirkung zwischen dem Unternehmensarchitekt und dem Softwarearchitekt kennen, z. B.:
 ** Unterstützung bei Architekturentscheidungen
 ** Erfahrungen aus den Projekten
 ** Austausch über neue Technologien
+* Entscheidungsbefugnisse für eine KI-gestützte Geschäftsfähigkeit zwischen den Verantwortlichen für Fachbereich, Architektur, Betrieb und Risikomanagement aufteilen. 
+* Die Zuordnung anhand eines strittigen Ergebnisses eines Pilotprojekts überprüfen. Dabei festlegen, wer die Ausweitung genehmigen darf, wer den Betrieb stoppen kann, wer für die Behebung von Mängeln verantwortlich ist und wie die mit der menschlichen Aufsicht betraute Person tatsächlich eingreifen kann.
 
 // end::DE[]
 
 // tag::EN[]
 [[LG-3-1]]
-==== LG 3-1: Governance Terms and Concepts
+==== LG 3-1: Governance concepts and terminology, AI risk classification and compliance
 * Know the definition, objectives, and benefits of architecture governance
 * Understand the tasks of architecture governance, e.g. risk management, compliance.
 * Understand the correlation between enterprise architecture and software architecture in terms of governance.
 * Explain the function, role, and composition of architecture boards.
 * Understand that requirements and acceptance criteria are a basis for compliance.
 * Understand methods for monitoring and assessing architecture compliance, e.g. according to TOGAF.
+* Classify an AI use case under a supplied risk policy and translate that classification into reviewable controls. 
+* For each material risk, specify the control, the evidence that would demonstrate it works, and any residual risk requiring escalation. 
+* Distinguish an architecture conformance finding from a legal compliance determination.
+
 
 [[LG-3-2]]
-==== LG 3-2: Governance roles and responsibilities.
+==== LG 3-2: AI-Governance responsibilities and oversight
 * Understand the different architect roles (e.g. enterprise architect, solution architect and software architect) and responsibilities, as well as their delineation and interrelationships.
 * Understand collaboration as a success factor across architecture and business domains, e.g. through architecture communities.
 * Understand the Interaction between the enterprise architect and the software architect, e.g.:
 ** Support in architecture decisions.
 ** Experiences from projects
 ** Discussions about new technologies
+* Allocate decision rights for an AI-enabled capability across business, architecture, operations and risk roles. 
+* Test the allocation on a disputed pilot result: identify who may approve expansion, who can stop operation, who owns remediation, and how the person providing human oversight can actually intervene.
+
 
 // end::EN[]
 
